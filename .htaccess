@@ -12,3 +12,11 @@
 <Files "favicon.ico">
   Header set Cache-Control "max-age=86400, public"
 </Files>
+
+RewriteEngine On
+RewriteBase /
+
+# Красивый URL: /managment -> /managment.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^managment/?$ managment.php [L,QSA]
