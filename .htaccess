@@ -16,6 +16,9 @@
 RewriteEngine On
 RewriteBase /
 
+# Редирект со старой страницы заявок на новую панель
+RewriteRule ^requests-list\.php$ /managment [R=301,L]
+
 # Красивый URL: /managment -> /managment.php
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
