@@ -45,6 +45,7 @@
   <meta name="theme-color" content="#ffffff">
 
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="blog.css">
 </head>
 <body>
 
@@ -60,10 +61,11 @@
 
       <nav class="header__nav" aria-label="Основная навигация">
         <a href="#industries">Отрасли</a>
-        <a href="#products">Продукция</a>
+        <a href="#products">Наши работы</a>
         <a href="#technologies">Технологии</a>
         <a href="#services">Услуги</a>
         <a href="#about">О компании</a>
+        <a href="blog">Блог</a>
         <a href="#contacts">Контакты</a>
       </nav>
 
@@ -267,6 +269,76 @@
       </div>
     </div>
   </section>
+  
+  <!-- ============================================
+     НАШИ РАБОТЫ (превью кейсов из блога)
+     ============================================ -->
+<section class="blog-grid-section" id="products">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__eyebrow">Кейсы</span>
+      <h2 class="section__title">Наши работы</h2>
+      <p class="section__subtitle">Запущенные установки с характеристиками, ценой и сроками</p>
+    </div>
+
+    <div class="blog-grid">
+
+      <a href="aglоprisad" class="blog-card">
+        <div class="blog-card__media">
+          <img src="media/images/blog/aglоprisad-cover.jpg" alt="Установка аглоприсада" loading="lazy">
+          <span class="blog-card__video-badge">▶ видео</span>
+        </div>
+        <div class="blog-card__body">
+          <div class="blog-card__meta"><time datetime="2026-11-28">28 ноября 2026</time></div>
+          <h3 class="blog-card__title">Запустили установку по получению аглоприсада</h3>
+          <p class="blog-card__excerpt">150 т/ч, Fe 55%, фракция −10 мм. Перечистка хвостов с выходом 4–7%.</p>
+          <div class="blog-card__footer">
+            <span class="blog-card__price">7 000 000 ₽ с НДС</span>
+            <span class="blog-card__time">⏱ 55 дн.</span>
+            <span class="blog-card__arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="separator-plbs" class="blog-card">
+        <div class="blog-card__media">
+          <img src="media/images/blog/plbs-cover.jpg" alt="Сепаратор ПЛБС" loading="lazy">
+        </div>
+        <div class="blog-card__body">
+          <div class="blog-card__meta"><time datetime="2026-10-30">30 октября 2026</time></div>
+          <h3 class="blog-card__title">Комплекс обогащения с сепаратором ПЛБС на 70 т/ч</h3>
+          <p class="blog-card__excerpt">Мокрое обогащение. Извлечение Fe до 67% при крупности до 100 мкм.</p>
+          <div class="blog-card__footer">
+            <span class="blog-card__price">от 12 400 000 ₽</span>
+            <span class="blog-card__time">⏱ 70 дн.</span>
+            <span class="blog-card__arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="shlak-pererabotka" class="blog-card">
+        <div class="blog-card__media">
+          <img src="media/images/blog/shlak-cover.jpg" alt="Переработка шлаков С-200" loading="lazy">
+        </div>
+        <div class="blog-card__body">
+          <div class="blog-card__meta"><time datetime="2026-05-27">27 мая 2026</time></div>
+          <h3 class="blog-card__title">Комплекс переработки металлургических шлаков С-200</h3>
+          <p class="blog-card__excerpt">Извлечение металла из шлаков с засором не более 1%.</p>
+          <div class="blog-card__footer">
+            <span class="blog-card__price">от 9 800 000 ₽</span>
+            <span class="blog-card__time">⏱ 60 дн.</span>
+            <span class="blog-card__arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <div style="text-align:center; margin-top:32px;">
+      <a href="blog" class="btn btn--ghost">Все кейсы →</a>
+    </div>
+  </div>
+</section>
 
   <!-- ============================================
        УСЛУГИ — СПИСОК
@@ -414,6 +486,7 @@
         <a href="#technologies">Технологии</a>
         <a href="#services">Услуги</a>
         <a href="#about">О компании</a>
+        <a href="blog">Блог</a>
       </div>
       <div class="footer__col">
         <span class="footer__title">Соцсети</span>

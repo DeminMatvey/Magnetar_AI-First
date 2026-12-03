@@ -23,3 +23,18 @@ RewriteRule ^requests-list\.php$ /managment [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^managment/?$ managment.php [L,QSA]
+
+Options -MultiViews
+RewriteEngine On
+
+# /blog        → blog.html
+# /aglоprisad  → aglоprisad.html
+# /phone       → phone.html  (то, что вы хотели)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([a-zA-Z0-9_-]+)$ $1.html [L]
+
+# Старые .html → без .html (302, чтобы поисковики не ругались)
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=302,L]
