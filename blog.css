@@ -22,7 +22,7 @@
 .blog-grid-section { padding: 32px 0 80px; }
 .blog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(1fr, 1fr));
   gap: 24px;
 }
 
@@ -181,6 +181,14 @@
   background: #1a1a1a;
   margin-bottom: 40px;
   aspect-ratio: 16 / 9;
+}
+/* ===== Вертикальное видео (portrait) ===== */
+.post__media--vertical {
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  max-width: 420px;      /* ограничиваем ширину — иначе на десктопе будет башня */
+  margin-left: auto;
+  margin-right: auto;
 }
 .post__video, .post__image {
   width: 100%; height: 100%;
